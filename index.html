@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./assets/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/styles/normalize.css">
+    <link rel="stylesheet" href="./assets/styles/styles.css">
+    <title>Sudoku</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <h1>SUDOKU</h1>
+            <div class="last-games-btn"></div>
+            <div class="rules-btn"></div>
+        </div>
+    </header>
+    <main class="main">
+
+        <div class="game-container">
+
+            <div class="game-controls">
+                <div class="game-level closed">
+                    <span class="selected" data-level="easy">easy</span>
+                    <div class="game-level-options">
+                        <ul>
+                            <li class="level" data-level="supereasy">supereasy</li>
+                            <li class="level" data-level="easy">
+                                easy</li>
+                            <li class="level" data-level="medium">medium</li>
+                            <li class="level" data-level="hard">hard</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="new-game">new game</div>
+                <div class="check-result">check</div>
+            </div>
+            <div class="game-body">
+                <table class="sudoku-table type">
+                    <!-- filled in script -->
+                </table>
+                <div class="separators">
+                    <!-- filled in script -->
+                </div>
+
+            </div>
+            <div>
+                <table class="numbers-to-choose">
+                    <tr>
+                        <!-- filled in script -->
+                    </tr>
+                </table>
+            </div>
+
+            <!-- HINTS-->
+            <div class="information">
+            </div>
+            <div class="hint-1">
+                <p><span>Choose supereasy mode for fast solving >></span></p>
+            </div>
+            <div class="hint-2">
+                <p><span>You can choose the number and just click on empty cell to insert it</span></p>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="footer-container">
+            <time>© 2022</time>
+            <a class="github-link" href="https://github.com/musoidus">musoidus</a>
+            <a class="school-link" href="https://rs.school/js/"></a>
+        </div>
+    </footer>
+    <div class="overlay"></div>
+    <script src="./index.js"></script>
+</body>
+
+</html>
